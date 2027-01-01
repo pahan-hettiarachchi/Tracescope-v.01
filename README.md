@@ -6,6 +6,19 @@
 
 > **Scope:** This is a tested starter, not a complete forensic acquisition suite. Firefox, extensions, multi-profile discovery, live browser acquisition, case management, Streamlit and CSV are future milestones. No maliciousness verdict is inferred from a rule hit.
 
+## Demo
+
+### Video Walkthrough
+
+https://github.com/user-attachments/assets/7dc5bbb3-d1f9-4a49-bc2c-32317a9f3483
+
+### Screenshots
+
+| | |
+| :---: | :---: |
+| ![TraceScope Screenshot 1](screenshots/Screenshot%202027-01-01%20212912.png) | ![TraceScope Screenshot 2](screenshots/Screenshot%202027-01-01%20212925.png) |
+| ![TraceScope Screenshot 3](screenshots/Screenshot%202027-01-01%20213016.png) | ![TraceScope Screenshot 4](screenshots/Screenshot%202027-01-01%20213315.png) |
+
 ## Quick start
 
 Python 3.10+ required.
