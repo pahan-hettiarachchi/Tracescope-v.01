@@ -1,4 +1,4 @@
-# 🔎 TraceScope
+# 🔎 TraceScope 0.1
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![Status](https://img.shields.io/badge/Status-Starter%20v0.1-orange) ![Category](https://img.shields.io/badge/Category-DFIR-purple) ![License](https://img.shields.io/badge/License-MIT-green)
 
